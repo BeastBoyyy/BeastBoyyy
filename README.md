@@ -1,96 +1,38 @@
-<!--
-External media credits:
-- Manga/anime wallpaper bundled at assets/aki-hayakawa-chainsaw-man.jpg
-- Anime coding GIF: https://tenor.com/view/new-game-ahagon-umiko-programming-work-working-at-work-gif-13247664
--->
+<!-- Every panel in assets/ is an SVG built by assets/forge.py around public-domain art and real project captures (assets/art/CREDITS.md). Edit the words there and run: python assets/forge.py -->
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/BeastBoyyy/BeastBoyyy/main/assets/aki-hayakawa-chainsaw-man.jpg" alt="Aki Hayakawa Chainsaw Man wallpaper banner" width="100%" />
+<img src="assets/hero.svg" width="100%" alt="Aryan Gothwal: hand-tracked interfaces, real-time shaders, desktop and Android apps. Background: Gustave Doré, Idylls of the King" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:060818,45:7B2FF7,100:F72585&text=BeastBoyyy&fontColor=ffffff&fontSize=48&fontAlignY=35&animation=fadeIn&desc=Aryan%20Gothwal%20%7C%20building%20in%20neon%20mode&descSize=15&descAlignY=58" alt="BeastBoyyy animated header" width="100%" />
+<img src="assets/h-chronicle.svg" width="100%" alt="The Chronicle: about me" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=700&color=F72585&center=true&vCenter=true&width=900&lines=console.log(%22Welcome+to+the+dojo%22);Clean+code.+Sharp+UI.+Fast+experiments.;Anime+energy.+Developer+discipline.;Learning,+building,+shipping.)](https://git.io/typing-svg)
+<img src="assets/about.svg" width="100%" alt="I am Aryan Gothwal. I build software you can see and touch: interfaces you steer with your bare hands, GPU shaders written line by line, a Rust app that re-skins a whole Windows desktop in one click, and Android apps. Current project: Rice Studio. Latest release: Pinch-Box. Drawn to computer vision, real-time graphics and motion in UI." />
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=BeastBoyyy&style=for-the-badge&color=ff006e&label=PROFILE+VIEWS" alt="Profile views" />
-  <img src="https://img.shields.io/badge/Status-Building-7B2FF7?style=for-the-badge&logo=github&logoColor=white" alt="Status: Building" />
-  <img src="https://img.shields.io/badge/Mode-Neon%20Focus-F72585?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Mode: Neon Focus" />
-</p>
+<img src="assets/h-relics.svg" width="100%" alt="Relics: selected projects" />
 
-</div>
+<a href="https://github.com/BeastBoyyy/pinch-box"><img src="assets/card-pinch-box.svg" width="49%" alt="Pinch-Box: draw a box in the air with both hands, pinch to lock it, and stack live GPU effects on your webcam. JavaScript, WebGL2, GLSL, MediaPipe." /></a>
+<a href="https://github.com/BeastBoyyy/WIP"><img src="assets/card-rice-studio.svg" width="49%" alt="Rice Studio (work in progress): re-themes a whole Windows desktop in one click. Rust, Slint, WGSL." /></a>
+<a href="https://github.com/BeastBoyyy/portals-to-other-dimensions"><img src="assets/card-portals.svg" width="49%" alt="Portals to Other Dimensions: open a portal between your hands and twist your wrists to change what is inside. Python, OpenGL, GLSL, MediaPipe." /></a>
+<a href="https://github.com/BeastBoyyy/mihon-nova"><img src="assets/card-mihon-nova.svg" width="49%" alt="Mihon Nova: Android manga reader built on Mihon with local recommendations and smooth theme motion. Kotlin." /></a>
+<a href="https://github.com/BeastBoyyy/Air-Writing"><img src="assets/card-air-writing.svg" width="49%" alt="Air Writing Pro: write in mid-air with one finger, gesture tools, fully offline. TypeScript, Windows, macOS." /></a>
+<a href="https://github.com/BeastBoyyy/labpaper"><img src="assets/card-labpaper.svg" width="49%" alt="LabPaper: runs class tests in a school computer lab with a live board of every PC. JavaScript, Cloudflare Pages, D1." /></a>
 
-<table>
-  <tr>
-    <td width="43%">
-      <img src="https://media1.tenor.com/m/AlUkiGkR2j8AAAAd/new-game-ahagon-umiko-programming.gif" alt="Anime coding GIF" width="100%" />
-    </td>
-    <td width="57%">
+<img src="assets/h-arsenal.svg" width="100%" alt="Arsenal: what I build with" />
 
-```txt
-> whoami
-Aryan Gothwal
+<img src="assets/arsenal.svg" width="100%" alt="Languages: Rust, Kotlin, Python, TypeScript, JavaScript. Graphics and vision: WebGL2, GLSL, WGSL, OpenGL, MediaPipe. Platforms: Windows, macOS, Android, Slint UI, Cloudflare Pages, D1." />
 
-> current_mode
-learning + building + shipping
-
-> vibe
-manga panels, neon terminals, clean UI
-
-> mission
-turn ideas into working things
-```
-
-  </td>
-  </tr>
-</table>
-
-<div align="center">
-
-## Tech Arsenal
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,java,cpp,mongodb,mysql,git,github,vscode&theme=dark" alt="Tech stack icons" />
-
-## GitHub Pulse
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BeastBoyyy&theme=radical" alt="GitHub stats" />
-<img width="49%" src="https://streak-stats.demolab.com?user=BeastBoyyy&theme=radical&hide_border=true&background=0D1117&ring=F72585&fire=F72585&currStreakLabel=FFFFFF" alt="GitHub streak" />
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BeastBoyyy&theme=radical" alt="Top languages by repository" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BeastBoyyy&theme=radical" alt="Top languages by commit" />
-
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BeastBoyyy&theme=radical" alt="GitHub profile summary" />
-
-## Trophy Room
-
-<p>
-  <img src="https://img.shields.io/badge/Quest-Code%20Streak-F72585?style=for-the-badge&logo=github&logoColor=white" alt="Code streak badge" />
-  <img src="https://img.shields.io/badge/Quest-Open%20Source-7B2FF7?style=for-the-badge&logo=git&logoColor=white" alt="Open source badge" />
-  <img src="https://img.shields.io/badge/Quest-Build%20Mode-00D9FF?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Build mode badge" />
-</p>
-
-## Activity Flow
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=BeastBoyyy&bg_color=0D1117&color=FFFFFF&line=F72585&point=7B2FF7&area=true&hide_border=true" alt="GitHub activity graph" />
-
-## Contribution Snake
+<img src="assets/h-deeds.svg" width="100%" alt="Constellation of deeds: my contributions, one square per day" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BeastBoyyy/BeastBoyyy/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BeastBoyyy/BeastBoyyy/output/github-contribution-grid-snake.svg" />
-  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/BeastBoyyy/BeastBoyyy/output/github-contribution-grid-snake.svg" />
+  <img width="100%" alt="Animated contribution graph" src="https://raw.githubusercontent.com/BeastBoyyy/BeastBoyyy/output/github-contribution-grid-snake.svg" />
 </picture>
 
-## Connect
+<img src="assets/h-summon.svg" width="100%" alt="Summon me: where to find me" />
 
-<a href="https://github.com/BeastBoyyy">
-  <img src="https://img.shields.io/badge/GitHub-BeastBoyyy-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-</a>
+<a href="https://github.com/BeastBoyyy"><img src="assets/btn-github.svg" width="260" alt="GitHub: @BeastBoyyy" /></a>
+<a href="https://github.com/BeastBoyyy?tab=repositories"><img src="assets/btn-repos.svg" width="260" alt="All repositories: every project, newest first" /></a>
 
-<br />
-<br />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:F72585,50:7B2FF7,100:060818&animation=fadeIn" alt="Animated footer wave" width="100%" />
+<img src="assets/footer.svg" width="100%" alt="Built in the dark, shipped to the light." />
 
 </div>
-

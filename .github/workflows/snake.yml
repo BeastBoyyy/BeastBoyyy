@@ -20,7 +20,7 @@ jobs:
           github_user_name: BeastBoyyy
           outputs: |
             dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#f3efe6&color_dots=#15151b,#3a3a44,#6b6874,#a8a49b,#f3efe6
 
       - name: Publish snake SVGs
         uses: crazy-max/ghaction-github-pages@v4

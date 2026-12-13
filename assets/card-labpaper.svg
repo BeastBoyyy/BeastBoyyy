@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 232" width="440" height="232" role="img" aria-label="LabPaper: Runs class tests in a school computer lab: a question bank, a live board of every PC, and MCQs that mark themselves. Built with JavaScript · Cloudflare Pages · D1."><title>LabPaper: Runs class tests in a school computer lab: a question bank, a live board of every PC, and MCQs that mark themselves. Built with JavaScript · Cloudflare Pages · D1.</title><style>
+.kb{transform-box:fill-box;transform-origin:center;animation:kb 26s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.1) translate(-2.5%,-1.5%)}}
+.enter{animation:enter 600ms cubic-bezier(.22,1,.36,1) both}
+@keyframes enter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.wv{animation:wv 7s ease-in-out infinite}
+@keyframes wv{0%,100%{fill-opacity:1}7%{fill-opacity:.3}16%{fill-opacity:1}}
+.ty{animation:ty 600ms linear both}
+@keyframes ty{from{fill-opacity:0}to{fill-opacity:1}}
+.mist{mix-blend-mode:screen}
+.driftA{animation:driftA 34s ease-in-out infinite alternate}
+@keyframes driftA{from{transform:translateX(-420px)}to{transform:translateX(0)}}
+.driftB{animation:driftB 23s ease-in-out infinite alternate}
+@keyframes driftB{from{transform:translateX(0)}to{transform:translateX(-420px)}}
+.sweep{animation:sweep 13s linear infinite}
+@keyframes sweep{from{transform:translateX(-600px)}to{transform:translateX(1800px)}}
+.draw{stroke-dasharray:1;animation:draw 7s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes draw{0%{stroke-dashoffset:1}30%,72%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.glow{animation:glow 8s ease-in-out infinite}
+@keyframes glow{0%,100%{fill:#8a857b}10%,22%{fill:#ece7dd}32%{fill:#8a857b}}
+.lamp{animation:lamp 18s ease-in-out infinite alternate}
+@keyframes lamp{from{transform:translate(-120px,30px)}to{transform:translate(360px,-20px)}}</style><defs><clipPath id="frame"><rect width="440" height="232" rx="16"/></clipPath><radialGradient id="lamp"><stop offset="0" stop-color="#ece7dd" stop-opacity=".07"/><stop offset="1" stop-color="#ece7dd" stop-opacity="0"/></radialGradient></defs><g clip-path="url(#frame)"><rect width="440" height="232" fill="#0f0f13"/><ellipse class="lamp" style="animation-delay:-15s" cx="120" cy="110" rx="220" ry="140" fill="url(#lamp)"/><text x="24" y="44" font-family="'Cinzel','Trajan Pro','Cormorant SC',Georgia,serif" font-size="14" font-weight="400" fill="#8a857b" text-anchor="start" >VI</text><text xml:space="preserve" x="24" y="92" font-family="'Cinzel','Trajan Pro','Cormorant SC',Georgia,serif" font-size="32" font-weight="500" fill="#ece7dd" text-anchor="start"><tspan class="wv" style="animation-delay:2.500s">L</tspan><tspan class="wv" style="animation-delay:2.590s">a</tspan><tspan class="wv" style="animation-delay:2.680s">b</tspan><tspan class="wv" style="animation-delay:2.770s">P</tspan><tspan class="wv" style="animation-delay:2.860s">a</tspan><tspan class="wv" style="animation-delay:2.950s">p</tspan><tspan class="wv" style="animation-delay:3.040s">e</tspan><tspan class="wv" style="animation-delay:3.130s">r</tspan></text><line class="draw" style="animation-delay:2.5s" pathLength="1" x1="24" y1="108" x2="192" y2="108" stroke="#ece7dd" stroke-opacity=".3"/><text x="24" y="140" font-family="'Instrument Sans','Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="400" fill="#a8a297" text-anchor="start" >Runs class tests in a school computer lab: a</text><text x="24" y="162" font-family="'Instrument Sans','Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="400" fill="#a8a297" text-anchor="start" >question bank, a live board of every PC, and MCQs</text><text x="24" y="184" font-family="'Instrument Sans','Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="400" fill="#a8a297" text-anchor="start" >that mark themselves.</text><text xml:space="preserve" x="24" y="208" font-family="'JetBrains Mono','Cascadia Mono',Consolas,'SF Mono',Menlo,monospace" font-size="12" fill="#8a857b"><tspan class="glow" style="animation-delay:3.0s">JavaScript</tspan><tspan fill="#4a4a52"> · </tspan><tspan class="glow" style="animation-delay:4.2s">Cloudflare Pages</tspan><tspan fill="#4a4a52"> · </tspan><tspan class="glow" style="animation-delay:5.4s">D1</tspan></text></g><rect x=".5" y=".5" width="439" height="231" rx="15.5" fill="none" stroke="#ece7dd" stroke-opacity=".1"/></svg>
